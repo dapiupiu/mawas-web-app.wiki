@@ -1,4 +1,4 @@
-## Kalender Sprint
+# Kalender Sprint
 
 | Sprint | Tanggal | Planning | Mid-Sync | Review+Retro |
 | --- | --- | --- | --- | --- |
